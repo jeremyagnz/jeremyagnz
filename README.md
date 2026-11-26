@@ -1,86 +1,97 @@
-<h1 align="center">Jeremy Arias Gonzalez</h1>
+<h1 align="center">Hi, I'm Jeremy Arias Gonzalez 👋</h1>
+
 <p align="center">
-  <b>Full Stack Developer</b>
-  <br/>
-  <a href="https://jeremyagnz.github.io/JeremyagnzPage/">Portfolio</a>
-  ·
-  <a href="mailto:jeremyagnz@gmail.com">jeremyagnz@gmail.com</a>
-  ·
-  <a href="https://www.linkedin.com/in/jeremy-arias-9915b3218/">LinkedIn</a>
-  ·
-  <a href="https://instagram.com/jeremyagnz">Instagram</a>
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=0E75B6&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;Angular+%7C+React+%7C+Azure;Building+AI-powered+web+apps" alt="Typing SVG" />
+  </a>
 </p>
 
 <p align="center">
+  <a href="https://jeremyagnz.github.io/JeremyagnzPage/"><img src="https://img.shields.io/badge/Portfolio-0e75b6?style=flat&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/jeremy-arias-9915b3218/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:jeremyagnz@gmail.com"><img src="https://img.shields.io/badge/Email-333333?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://instagram.com/jeremyagnz"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white" alt="Instagram" /></a>
   <img src="https://komarev.com/ghpvc/?username=jeremyagnz&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
-  <img src="https://img.shields.io/badge/Focus-Full%20Stack-0e75b6" alt="Focus: Full Stack" />
-  <img src="https://img.shields.io/badge/Location-United%20States-0e75b6" alt="Location" />
 </p>
 
 ---
 
-## About me
+## 🧑‍💻 About me
 
-- 👨‍💻 Projects: https://jeremyagnz.github.io/JeremyagnzPage/
-- 📫 Contact: **jeremyagnz@gmail.com**
+I'm a **Full Stack Developer** from the 🇩🇴 **Dominican Republic** who enjoys turning ideas into fast, clean and useful web products — from the UI in Figma to deployment in the cloud.
 
----
-
-## Tech stack
-
-<p align="center">
-  <a href="https://angular.io" target="_blank" rel="noreferrer">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angular/angular-original.svg" alt="Angular" width="42" height="42" />
-  </a>
-  <a href="https://azure.microsoft.com/" target="_blank" rel="noreferrer">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" alt="Azure" width="42" height="42" />
-  </a>
-  <a href="https://getbootstrap.com" target="_blank" rel="noreferrer">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" alt="Bootstrap" width="42" height="42" />
-  </a>
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3" width="42" height="42" />
-  </a>
-  <a href="https://www.figma.com/" target="_blank" rel="noreferrer">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt="Figma" width="42" height="42" />
-  </a>
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" width="42" height="42" />
-  </a>
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5" width="42" height="42" />
-  </a>
-</p>
+- 🔭 Currently building **[ChequealoAI](https://chequealoai.netlify.app)** — an AI-powered news verification platform for the Dominican Republic
+- 🌱 Exploring AI integrations, PWAs and automation tools
+- 🤝 Open to collaborations, freelance work and interesting side projects
+- ⚡ Fun fact: I also trade futures, so I like building things that are fast and data-driven
 
 ---
 
-## GitHub stats
+## 🚀 Featured project
 
-<div align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=jeremyagnz&show_icons=true&locale=en" alt="GitHub Stats" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs?username=jeremyagnz&show_icons=true&locale=en&layout=compact" alt="Top Languages" />
-</div>
+<table>
+  <tr>
+    <td>
+      <h3>🔎 <a href="https://chequealoai.netlify.app">ChequealoAI</a></h3>
+      <p>AI-powered platform to verify news and claims circulating in the Dominican Republic.</p>
+      <p>
+        <img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" alt="React" />
+        <img src="https://img.shields.io/badge/Netlify-00C7B7?style=flat&logo=netlify&logoColor=white" alt="Netlify" />
+        <img src="https://img.shields.io/badge/AI-Powered-8A2BE2?style=flat" alt="AI" />
+      </p>
+    </td>
+  </tr>
+</table>
 
-<div align="center">
-  <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=jeremyagnz" alt="GitHub Streak" />
-</div>
+👉 More projects in my **[portfolio](https://jeremyagnz.github.io/JeremyagnzPage/)**.
 
 ---
 
-### Connect
+## 🛠️ Tech stack
+
+**Frontend**
 
 <p>
-  If you want to collaborate or just say hi, feel free to reach out:
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,angular,react,bootstrap" alt="Frontend skills" />
+</p>
+
+**Cloud, DevOps & Tools**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=azure,netlify,git,github,figma,vscode" alt="Tools" />
+</p>
+
+---
+
+## 📊 GitHub stats
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=jeremyagnz&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs?username=jeremyagnz&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
+</div>
+
+<div align="center">
+  <img height="165" src="https://streak-stats.demolab.com?user=jeremyagnz&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</div>
+
+---
+
+## 📫 Let's connect
+
+<p align="center">
+  If you want to collaborate, have a project in mind, or just want to say hi — my inbox is open.
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/jeremy-arias-9915b3218/" target="_blank" rel="noreferrer">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://instagram.com/jeremyagnz" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
   <a href="mailto:jeremyagnz@gmail.com">
-    <img src="https://img.shields.io/badge/Email-jeremyagnz%40gmail.com-333333?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-Say%20hi-333333?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://jeremyagnz.github.io/JeremyagnzPage/" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-0e75b6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
   </a>
 </p>
+
+<p align="center">⭐ Thanks for stopping by!</p>
