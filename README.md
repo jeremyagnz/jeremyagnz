@@ -32,12 +32,16 @@ I'm a **Full Stack Developer** from the 🇩🇴 **Dominican Republic** who enjo
 <table>
   <tr>
     <td>
-      <h3>🔎 <a href="https://chequealoai.netlify.app">ChequealoAI</a></h3>
-      <p>AI-powered platform to verify news and claims circulating in the Dominican Republic.</p>
+      <h3>⚾ <a href="LINK_DEMO">JZ Softbol</a></h3>
+      <p>Softball app inspired by the MLB app experience — scores, teams and game information in a clean, mobile-first interface.</p>
       <p>
         <img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" alt="React" />
+        <img src="https://img.shields.io/badge/PWA-5A0FC8?style=flat&logo=pwa&logoColor=white" alt="PWA" />
         <img src="https://img.shields.io/badge/Netlify-00C7B7?style=flat&logo=netlify&logoColor=white" alt="Netlify" />
-        <img src="https://img.shields.io/badge/AI-Powered-8A2BE2?style=flat" alt="AI" />
+      </p>
+      <p>
+        <a href="LINK_DEMO"><img src="https://img.shields.io/badge/Live%20Demo-0e75b6?style=flat&logo=googlechrome&logoColor=white" alt="Live Demo" /></a>
+        <a href="LINK_REPO"><img src="https://img.shields.io/badge/Source%20Code-181717?style=flat&logo=github&logoColor=white" alt="Source Code" /></a>
       </p>
     </td>
   </tr>
